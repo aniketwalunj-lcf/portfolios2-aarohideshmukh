@@ -1,0 +1,58 @@
+REUSABLE AI PROMPT — PROFESSIONAL DATA ANALYST PORTFOLIO
+
+Create a complete, professional, modern and responsive personal portfolio website for a Data Analyst. Produce the complete project source files and package them in a ZIP. Do not return only an outline or partial snippets.
+
+CANDIDATE DETAILS
+- Full name: [Full name]
+- Location: [City, State, Country]
+- Target role: [Data Analyst / BI Analyst / Reporting Analyst]
+- Email: [Email]
+- Phone (optional): [Phone]
+- LinkedIn URL: [URL]
+- GitHub URL: [URL]
+- Short career objective: [Objective]
+
+PROFESSIONAL SUMMARY
+Use the candidate's actual education, skills, projects and experience to write a concise, credible summary. Do not invent years of experience, employers, achievements, metrics or qualifications.
+
+TECHNICAL SKILLS
+[List actual skills: Excel, SQL, MySQL, Python, Pandas, Power BI, DAX, Power Query, data modelling, data cleaning, EDA, dashboard development, reporting, etc.]
+
+EDUCATION AND CERTIFICATIONS
+For each item provide exact qualification/certification, institution/provider, dates and relevant topics. If information is missing, use editable placeholders.
+
+PROJECTS
+For every project include:
+- Project name and category
+- Business problem or objective
+- Dataset/source (if known)
+- Data preparation and analysis performed
+- Tools and technologies
+- Key findings or verified outcome
+- Repository or demo URL
+Never fabricate results. Clearly identify sample concepts or practice projects.
+
+DESIGN REQUIREMENTS
+1. Use semantic HTML5 and clean CSS; avoid frameworks unless specifically needed.
+2. Create a distinct visual style suitable for a professional Data Analyst portfolio.
+3. Make the website responsive for desktop, tablet and mobile.
+4. Include navigation links for About, Projects, Skills, Education and Contact.
+5. Include a hero section with candidate name, target role, concise introduction and action links.
+6. Include a profile photo using exactly `profile_photo.jpg`. Use a responsive image with `object-fit: cover`, a suitable crop and descriptive alt text. If no real photo is provided, include a neutral placeholder, not a fabricated realistic face.
+7. Write a strong Professional Summary tailored to the supplied facts.
+8. Create detailed project cards with objective, approach, analysis, tools and verified outcome.
+9. Organise skills into sensible categories such as Data & Programming, Business Intelligence, Reporting and Professional Skills.
+10. Add Education & Certifications with editable placeholders where details are missing.
+11. Add a professional contact section with working mailto and social profile links.
+12. Use accessible contrast, readable typography, consistent spacing, semantic headings and mobile-friendly navigation.
+13. Validate HTML and ensure there are no malformed Markdown links inside HTML attributes.
+14. Do not invent candidate details. Clearly label demo data and sample projects.
+
+REQUIRED ZIP OUTPUT
+Name the archive `portfolios2-[candidate-name].zip` and include:
+- `index.html`
+- `profile_photo.jpg`
+- `README.md`
+- `prompt.txt` (this full reusable prompt)
+
+README must explain how to preview locally, replace candidate details and photo, and publish using GitHub Pages. Confirm all four files exist in the ZIP and provide a download link. Briefly list the sample fields the candidate must update before publishing.
